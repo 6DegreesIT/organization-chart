@@ -5,14 +5,11 @@ import AsifPic from "./assets/aasif.jpg";
 import AbhishekPersonnel from "./assets/ABHISHEK.jpg";
 import AmitPersonnel from "./assets/AMIT.jpg";
 import AmanPic from "./assets/Aman.jpeg";
-import AkankshaPic from "./assets/akanksha.jpeg";
-import PardeepRanaPic from "./assets/PardeepRana.png";
+import PrafullPic from "./assets/PRAFULL.jpg";
 import NiharikaDeshmukh from "./assets/Niharika-Deshmukh.jpg";
 import BhuvneshPic from "./assets/Bhuvnesh.jpg";
 import ShaliniLashkari from "./assets/ShaliniLashkari.jpg";
 import PriyalPic from "./assets/priyalMakwana.jpeg";
-import HarshGangwane from "./assets/HarshGangwane.jpeg";
-import AbdulAlimPic from "./assets/AbdulAlim.jpg";
 
 import VinayPersonnel from "./assets/VinayD.jpg";
 import JyotsnaPersonnel from "./assets/JyotsnaD.jpg";
@@ -22,10 +19,10 @@ import MohsinPic from "./assets/Mohsin.jpg";
 import DivyaDPic from "./assets/DivyaD.jpg";
 import ImranPic from "./assets/Imran.jpg";
 import SakshiPandit from "./assets/Sakshi-Pandit.JPG";
-import NitikaPic from "./assets/NITIKA.jpg";
+import YuktiChangalPic from "./assets/YuktiChangal.jpg";
 import AtulPaliwal from "./assets/AtulPaliwal.jpg";
 import SanjanaVarun from "./assets/SanjanaVarun.PNG";
-import DharamendraPic from "./assets/Dharm.jpg";
+import PriyanshPic from "./assets/priyansh.JPG";
 
 import ShubhamJain from "./assets/Shubham-Jain.jpg";
 import RajendraPersonnel from "./assets/RAJENDRA.jpg";
@@ -36,14 +33,14 @@ import VinodPersonnel from "./assets/VINOD.jpg";
 import SwetaDeshmukh from "./assets/Sweta-Deshmukh.jpg";
 import GautamPic from "./assets/Gautam.jpg";
 import ApoorvaPic from "./assets/apporvaBatra.jpg";
-import AkshatMandloi from "./assets/AkshatMandloi.JPG";
+import DevendraYadavPic from "./assets/DevendraYadav.jpg";
 import ShailendraPic from "./assets/Shailendra.jpg";
 import NikleshV from "./assets/NikleshV.jpg";
 import AyushS from "./assets/Ayush_Sharma.jpg";
 import AnshulKhandelwal from "./assets/AnshulKhandelwal.jpg";
 import AmitMaskarePic from "./assets/Amit_Maskare.JPG";
 import DikshaPic from "./assets/diksha_photo.jpg";
-import Mili_Jain from "./assets/Mili_Jain.jpg";
+import MayankPic from "./assets/Mayank.png";
 import SandeepMalviya from "./assets/SandeepMalviya.jpg";
 
 export const Vinay = {
@@ -54,7 +51,7 @@ export const Vinay = {
     department: "",
     name: "Vinay Deshmukh",
     title: "CEO",
-    totalReports: 3,
+    totalReports: 4,
   },
   hasChild: true,
   hasParent: false,
@@ -70,25 +67,222 @@ export const VinaysTeam = [
       department: "",
       name: "Jyotsna Deshmukh",
       title: "CFO",
-      totalReports: 3,
+      totalReports: 5,
     },
     hasChild: true,
     hasParent: true,
     // children: [],
   },
   {
-    id: 13,
+    id: 138,
     person: {
-      id: 13,
-      avatar: AkankshaPic,
+      id: 138,
+      avatar: AsifPic,
       department: "",
-      name: "Akanksha Saxena",
-      title: "COO",
-      totalReports: 4,
+      name: "Asif Qureshi",
+      title: "CTO",
+      totalReports: 6,
     },
     hasChild: true,
     hasParent: true,
-    // children: [],
+    children: [
+      {
+        id: 121,
+        person: {
+          id: 121,
+          avatar: AmitMaskarePic,
+          department: "",
+          name: "Amit Maskare",
+          title: "Sr. Lead Full Stack Developer",
+          totalReports: 1,
+        },
+        hasChild: true,
+        hasParent: true,
+        children: [{
+          id: 1232411,
+          person: {
+            id: 1232411,
+            avatar: PriyalPic,
+            department: "",
+            name: "Priyal Makwana",
+            title: "Full Stack Developer",
+            totalReports: 0,
+          },
+          hasChild: false,
+          hasParent: true,
+          // children: [],
+        }],
+      },
+      {
+        id: 12311,
+        person: {
+          id: 12311,
+          avatar: AmanPic,
+          department: "",
+          name: "Aman Kanojia",
+          title: "Sr. Full Stack Developer",
+          totalReports: 0,
+        },
+        hasChild: false,
+        hasParent: true,
+        // children: [],
+      },
+      {
+        id: 12312,
+        person: {
+          id: 12312,
+          avatar: ShailendraPic,
+          department: "",
+          name: "Shailendra Kewat",
+          title: "Sr. Front End Developer",
+          totalReports: 0,
+        },
+        hasChild: false,
+        hasParent: true,
+        // children: [],
+      },
+      {
+        id: 1212,
+        person: {
+          id: 1212,
+          avatar: ImranPic,
+          department: "",
+          name: "Imran Khan",
+          title: "Sr. Web Designer",
+          totalReports: 0,
+        },
+        hasChild: false,
+        hasParent: true,
+        children: [],
+      },
+      {
+        id: 12313,
+        person: {
+          id: 12313,
+          avatar: RajendraPersonnel,
+          department: "",
+          name: "Rajendra Patel",
+          title: "System Admin",
+          totalReports: 0,
+        },
+        hasChild: true,
+        hasParent: true,
+        // children: [],
+      },
+      {
+        id: 12314,
+        person: {
+          id: 12314,
+          avatar: AyushS,
+          department: "",
+          name: "Ayush Sharma",
+          title: "DevOps Engineer",
+          totalReports: 0,
+        },
+        hasChild: false,
+        hasParent: true,
+        // children: [],
+      },
+    ],
+  },
+  {
+    id: 131,
+    person: {
+      id: 131,
+      avatar: AmitPersonnel,
+      department: "",
+      name: "Amit Bokde",
+      title: "Solutions Architect",
+      totalReports: 3,
+    },
+    hasChild: true,
+    hasParent: true,
+    children: [{
+      id: 1312,
+      person: {
+        id: 1312,
+        avatar: KrishnapalPersonnel,
+        department: "",
+        name: "Krishnapal Dhakad",
+        title: "Tech lead",
+        totalReports: 2,
+      },
+      hasChild: false,
+      hasParent: true,
+      children: [
+        {
+          id: 13212,
+          person: {
+            id: 13212,
+            avatar: ShubhamJain,
+            department: "",
+            name: "Shubham Jain",
+            title: "Sr. Backend Developer",
+            totalReports: 0,
+          },
+          hasChild: false,
+          hasParent: true,
+          // children: [],
+        },
+        {
+          id: 132121,
+          person: {
+            id: 132121,
+            avatar: PrafullPic,
+            department: "",
+            name: "Prafull Patidar",
+            title: "Sr. Backend Developer",
+            totalReports: 0,
+          },
+          hasChild: false,
+          hasParent: true,
+          // children: [],
+        },
+      ],
+    },
+    {
+      id: 1321,
+      person: {
+        id: 1321,
+        avatar: PoojalPersonnel,
+        department: "",
+        name: "Poojal Joshi",
+        title: "Sr. Quality Analyst",
+        totalReports: 1,
+      },
+      hasChild: false,
+      hasParent: true,
+      children: [
+        {
+          id: 13214,
+          person: {
+            id: 13214,
+            avatar: SwetaDeshmukh,
+            department: "",
+            name: "Sweta Deshmukh",
+            title: "QA Engineer",
+            totalReports: 0,
+          },
+          hasChild: false,
+          hasParent: true,
+          // children: [],
+        },
+      ],
+    },
+    {
+      id: 1322,
+      person: {
+        id: 1322,
+        avatar: VinodPersonnel,
+        department: "",
+        name: "Vinod Noneria",
+        title: "Sr. Quality Analyst",
+        totalReports: 0,
+      },
+      hasChild: false,
+      hasParent: true,
+      // children: [],
+    }],
   },
   {
     id: 14,
@@ -98,7 +292,7 @@ export const VinaysTeam = [
       department: "",
       name: "Niharika Deshmukh",
       title: "Creative Head - devolve",
-      totalReports: 2,
+      totalReports: 3,
     },
     hasChild: true,
     hasParent: true,
@@ -128,8 +322,8 @@ export const JyotsnasTeam = [
       avatar: KaynatPersonnel,
       department: "",
       name: "Kaynat Nasir",
-      title: "Digital Marketing Head",
-      totalReports: 3,
+      title: "Head of Digital Marketing",
+      totalReports: 1,
     },
     hasChild: true,
     hasParent: true,
@@ -141,11 +335,96 @@ export const JyotsnasTeam = [
       avatar: GautamPic,
       department: "",
       name: "Gautam Tungare",
-      title: "Human Resource Head",
+      title: "Head of Human Resources",
       totalReports: 0,
     },
     hasChild: false,
     hasParent: true,
+  },
+  {
+    id: 134,
+    person: {
+      id: 134,
+      avatar: AbhishekPersonnel,
+      department: "",
+      name: "Abhishek Shukla",
+      title: "Sr. Project Manager",
+      totalReports: 3,
+    },
+    hasChild: true,
+    hasParent: true,
+    children: [ {
+      id: 1342,
+      person: {
+        id: 1342,
+        avatar: MohsinPic,
+        department: "",
+        name: "Mohsin Abbasi",
+        title: "Design Lead",
+        totalReports: 1,
+      },
+      hasChild: false,
+      hasParent: true,
+      children: [
+        {
+          id: 13421,
+          person: {
+            id: 13421,
+            avatar: DikshaPic,
+            department: "",
+            name: "Diksha Makode",
+            title: "Wordpress Designer",
+            totalReports: 0,
+          },
+          hasChild: false,
+          hasParent: true,
+          // children: [],
+        },
+      ],
+    },
+    {
+      id: 13441,
+      person: {
+        id: 13441,
+        avatar: DivyaDPic,
+        department: "",
+        name: "Divya Doshi",
+        title: "Sr. Web Developer",
+        totalReports: 0,
+      },
+      hasChild: false,
+      hasParent: true,
+      children: [],
+    },
+    {
+      id: 1317,
+      person: {
+        id: 1317,
+        avatar: AnshulPersonnel,
+        department: "",
+        name: "Anshul Bhawsar",
+        title: "Sr. PHP Developer",
+        totalReports: 0,
+      },
+      hasChild: false,
+      hasParent: true,
+      // children: [],
+    },
+  ],
+  },
+  {
+    id: 137,
+    person: {
+      id: 137,
+      avatar: AnshulKhandelwal,
+      department: "",
+      name: "Anshul Khandelwal",
+      title: "Head of Sales",
+      totalReports: 0,
+    },
+    hasChild: true,
+    hasParent: true,
+    // children: [],
   },
 ];
 
@@ -171,20 +450,20 @@ export const NiharikaTeam = [
       avatar: ApoorvaPic,
       department: "",
       name: "Apoorva Batra",
-      title: "Assistant Business Analyst cum Project Co-Ordinator",
+      title: "Business Analyst cum Project Co-Ordinator",
       totalReports: 1,
     },
     hasChild: false,
     hasParent: true,
     children: [
       {
-        id: 142,
+        id: 1421,
         person: {
-          id: 142,
-          avatar: AkshatMandloi,
+          id: 1421,
+          avatar: YuktiChangalPic,
           department: "",
-          name: "Akshat Mandloi",
-          title: "Junior Graphic Designer",
+          name: "Yukti Changal",
+          title: "BA Trainee",
           totalReports: 0,
         },
         hasChild: false,
@@ -193,19 +472,33 @@ export const NiharikaTeam = [
       },
     ],
   },
+  {
+    id: 142,
+    person: {
+      id: 142,
+      avatar: PriyanshPic,
+      department: "",
+      name: "Priyansh Vishwas",
+      title: "Graphics & UI//UX Designer",
+      totalReports: 0,
+    },
+    hasChild: false,
+    hasParent: true,
+    // children: [],
+  },
 ];
 
 
 export const KaynatsTeam = [
   {
-    id: 1124,
+    id: 11273,
     person: {
-      id: 1124,
-      avatar: NitikaPic,
+      id: 11273,
+      avatar: SandeepMalviya,
       department: "",
-      name: "Nitika Lunia",
-      title: "Team Lead - SEO Expert",
-      totalReports: 5,
+      name: "Sandeep Malviya",
+      title: "Team Lead SEO",
+      totalReports: 3,
     },
     hasChild: false,
     hasParent: true,
@@ -217,41 +510,70 @@ export const KaynatsTeam = [
           avatar: AtulPaliwal,
           department: "",
           name: "Atul Paliwal",
-          title: "SEO Specialist",
-          totalReports: 1,
+          title: "SEO Strategist",
+          totalReports: 2,
         },
         hasChild: false,
         hasParent: true,
         children: [
-            {
-        id: 11242,
+          {
+            id: 11244,
+            person: {
+              id: 11244,
+              avatar: NikleshV,
+              department: "",
+              name: "Niklesh Verma",
+              title: "Sr. SEO Executive",
+              totalReports: 0,
+            },
+            hasChild: false,
+            hasParent: true,
+            children: [],
+          },
+          {
+        id: 112712,
         person: {
-          id: 11242,
-          avatar: SanjanaVarun,
+          id: 112712,
+          avatar: DevendraYadavPic,
           department: "",
-          name: "Sanjana Varun",
-          title: "SEO Trainee",
-          totalReports: 0,
+          name: "Devendra Yadav",
+          title: "Sr. SEO Executive",
+          totalReports: 2,
         },
         hasChild: false,
         hasParent: true,
-        // children: [],
-      },
+        children: [
+          {
+            id: 1127121,
+            person: {
+              id: 1127121,
+              avatar: MayankPic,
+              department: "",
+              name: "Mayank Kachava",
+              title: "SEO Trainee",
+              totalReports: 0,
+            },
+            hasChild: false,
+            hasParent: true,
+            children: [],
+          },
+          {
+            id: 11242,
+            person: {
+              id: 11242,
+              avatar: SanjanaVarun,
+              department: "",
+              name: "Sanjana Varun",
+              title: "SEO Trainee",
+              totalReports: 0,
+            },
+            hasChild: false,
+            hasParent: true,
+            // children: [],
+          },
         ],
-      },
-      {
-        id: 11244,
-        person: {
-          id: 11244,
-          avatar: NikleshV,
-          department: "",
-          name: "Niklesh Verma",
-          title: "SEO Executive",
-          totalReports: 0,
-        },
-        hasChild: false,
-        hasParent: true,
-        children: [],
+      }
+        ],
       },
       {
         id: 11245,
@@ -260,21 +582,7 @@ export const KaynatsTeam = [
           avatar: ShaliniLashkari,
           department: "",
           name: "Shalini Lashkari",
-          title: "Content Writer",
-          totalReports: 0,
-        },
-        hasChild: false,
-        hasParent: true,
-        children: [],
-      },
-      {
-        id: 112712,
-        person: {
-          id: 112712,
-          avatar: Mili_Jain,
-          department: "",
-          name: "Mili Jain",
-          title: "SEO Executive",
+          title: "Sr. Content Writer",
           totalReports: 0,
         },
         hasChild: false,
@@ -296,368 +604,7 @@ export const KaynatsTeam = [
         children: [],
       },
     ],
-  },
-  {
-    id: 1127,
-    person: {
-      id: 1127,
-      avatar: PardeepRanaPic,
-      department: "",
-      name: "Pardeep Rana",
-      title: "Freelancer Senior Paid Media Specialist",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    children: [],
-  },
-  {
-    id: 11273,
-    person: {
-      id: 11273,
-      avatar: SandeepMalviya,
-      department: "",
-      name: "Sandeep Malviya",
-      title: "Sr. SEO Specialist",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    children: [],
   }
-];
-
-
-export const AmitsTeam = [
-  {
-    id: 1312,
-    person: {
-      id: 1312,
-      avatar: KrishnapalPersonnel,
-      department: "",
-      name: "Krishnapal Dhakad",
-      title: "Tech lead",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    // children: [],
-  },
-  {
-    id: 1317,
-    person: {
-      id: 1317,
-      avatar: AnshulPersonnel,
-      department: "",
-      name: "Anshul Bhawsar",
-      title: "Sr. PHP Developer",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    // children: [],
-  },
-  {
-    id: 1321,
-    person: {
-      id: 1321,
-      avatar: PoojalPersonnel,
-      department: "",
-      name: "Poojal Joshi",
-      title: "Sr. Quality Analyst",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    // children: [],
-  },
-  {
-    id: 1322,
-    person: {
-      id: 1322,
-      avatar: VinodPersonnel,
-      department: "",
-      name: "Vinod Noneria",
-      title: "Sr. Quality Analyst",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    // children: [],
-  },
-  {
-    id: 13212,
-    person: {
-      id: 13212,
-      avatar: ShubhamJain,
-      department: "",
-      name: "Shubham Jain",
-      title: "Sr. Backend Developer",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    // children: [],
-  },
-  {
-    id: 13214,
-    person: {
-      id: 13214,
-      avatar: SwetaDeshmukh,
-      department: "",
-      name: "Sweta Deshmukh",
-      title: "Trainee QA",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    // children: [],
-  },
-];
-export const AkankshasTeam = [
-  {
-    id: 131,
-    person: {
-      id: 131,
-      avatar: AmitPersonnel,
-      department: "",
-      name: "Amit Bokde",
-      title: "Solutions Architect",
-      totalReports: 6,
-    },
-    hasChild: true,
-    hasParent: true,
-    // children: [],
-  },
-  {
-    id: 134,
-    person: {
-      id: 134,
-      avatar: AbhishekPersonnel,
-      department: "",
-      name: "Abhishek Shukla",
-      title: "Sr. Project Manager",
-      totalReports: 4,
-    },
-    hasChild: true,
-    hasParent: true,
-    // children: [],
-  },
-  {
-    id: 137,
-    person: {
-      id: 137,
-      avatar: AnshulKhandelwal,
-      department: "",
-      name: "Anshul Khandelwal",
-      title: "BDE",
-      totalReports: 1,
-    },
-    hasChild: true,
-    hasParent: true,
-    children: [
-      {
-        id: 1371,
-        person: {
-          id: 1371,
-          avatar: HarshGangwane,
-          department: "",
-          name: "Harsh Gangwane",
-          title: "Junior BDE",
-          totalReports: 0,
-        },
-        hasChild: false,
-        hasParent: true,
-        // children: [],
-      },
-    ],
-  },
-  {
-    id: 138,
-    person: {
-      id: 138,
-      avatar: AsifPic,
-      department: "",
-      name: "Asif Qureshi",
-      title: "Technical Architect",
-      totalReports: 6,
-    },
-    hasChild: true,
-    hasParent: true,
-    children: [
-      {
-        id: 121,
-        person: {
-          id: 121,
-          avatar: AmitMaskarePic,
-          department: "",
-          name: "Amit Maskare",
-          title: "Sr. Lead Full Stack Developer",
-          totalReports: 1,
-        },
-        hasChild: true,
-        hasParent: true,
-        children: [{
-          id: 1232411,
-          person: {
-            id: 1232411,
-            avatar: PriyalPic,
-            department: "",
-            name: "Priyal Makwana",
-            title: "Junior Full Stack Developer",
-            totalReports: 0,
-          },
-          hasChild: false,
-          hasParent: true,
-          // children: [],
-        }],
-      },
-      {
-        id: 12311,
-        person: {
-          id: 12311,
-          avatar: AmanPic,
-          department: "",
-          name: "Aman Kanojia",
-          title: "Full Stack Developer",
-          totalReports: 0,
-        },
-        hasChild: false,
-        hasParent: true,
-        // children: [],
-      },
-      {
-        id: 12312,
-        person: {
-          id: 12312,
-          avatar: ShailendraPic,
-          department: "",
-          name: "Shailendra Kewat",
-          title: "Sr. Front End Developer",
-          totalReports: 0,
-        },
-        hasChild: false,
-        hasParent: true,
-        // children: [],
-      },
-      {
-        id: 1212,
-        person: {
-          id: 1212,
-          avatar: ImranPic,
-          department: "",
-          name: "Imran Khan",
-          title: "Web Designer",
-          totalReports: 0,
-        },
-        hasChild: false,
-        hasParent: true,
-        children: [],
-      },
-      {
-        id: 12313,
-        person: {
-          id: 12313,
-          avatar: RajendraPersonnel,
-          department: "",
-          name: "Rajendra Patel",
-          title: "System Admin",
-          totalReports: 0,
-        },
-        hasChild: true,
-        hasParent: true,
-        // children: [],
-      },
-      {
-        id: 12314,
-        person: {
-          id: 12314,
-          avatar: AyushS,
-          department: "",
-          name: "Ayush Sharma",
-          title: "Cloud Engineer",
-          totalReports: 0,
-        },
-        hasChild: false,
-        hasParent: true,
-        // children: [],
-      },
-    ],
-  },
-];
-
-export const AbhisheksTeam = [
-  {
-    id: 1342,
-    person: {
-      id: 1342,
-      avatar: MohsinPic,
-      department: "",
-      name: "Mohsin Abbasi",
-      title: "Sr. Designer",
-      totalReports: 1,
-    },
-    hasChild: false,
-    hasParent: true,
-    children: [
-      {
-        id: 13421,
-        person: {
-          id: 13421,
-          avatar: DikshaPic,
-          department: "",
-          name: "Diksha Makode",
-          title: "WP Design Trainee",
-          totalReports: 0,
-        },
-        hasChild: false,
-        hasParent: true,
-        // children: [],
-      },
-    ],
-  },
-  {
-    id: 1343,
-    person: {
-      id: 1343,
-      avatar: DharamendraPic,
-      department: "",
-      name: "Dharmendra Parmar",
-      title: "Design Lead",
-      totalReports: 0,
-    },
-    hasChild: true,
-    hasParent: true,
-    children: [],
-  },
-  {
-    id: 13441,
-    person: {
-      id: 13441,
-      avatar: DivyaDPic,
-      department: "",
-      name: "Divya Doshi",
-      title: "Sr. Web Developer",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    children: [],
-  },
-  {
-    id: 13445,
-    person: {
-      id: 13445,
-      avatar: AbdulAlimPic,
-      department: "",
-      name: "Abdul Alim",
-      title: "Wordpress Developer",
-      totalReports: 0,
-    },
-    hasChild: false,
-    hasParent: true,
-    children: [],
-  },
 ];
 
 export const AnkitsTeam = [
