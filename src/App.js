@@ -9,9 +9,9 @@ import {
   KaynatsTeam,
   VibhorsTeam,
   AnkitsTeam,
-  AmitsTeam,
-  AkankshasTeam,
-  AbhisheksTeam,
+  // AmitsTeam,
+  // AkankshasTeam,
+  // AbhisheksTeam,
   NiharikaTeam
 } from './Tree'
 
@@ -36,18 +36,18 @@ export default class App extends React.Component {
         return JyotsnasTeam
       case 12:
         return VibhorsTeam
-      case 13:
-        return AkankshasTeam
+      // case 13:
+      //   return AkankshasTeam
       case 14:
       return NiharikaTeam
       case 112:
         return KaynatsTeam
       case 123:
         return AnkitsTeam
-      case 131:
-        return AmitsTeam
-      case 134:
-        return AbhisheksTeam
+      // case 131:
+      //   return AmitsTeam
+      // case 134:
+      //   return AbhisheksTeam
       default:
         return console.log('no children')
     }
